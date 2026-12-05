@@ -22,36 +22,24 @@ The framework compares baseline and guarded LLM responses using structured test 
 
 ## System Architecture
 
-```text
-             JSONL Test Datasets
-                      |
-                      v
-        Security & Hallucination Testing
-                      |
-          +-----------+-----------+
-          |                       |
-          v                       v
-      Baseline LLM          Security Guardrails
-                                  |
-                                  v
-                             Guarded LLM
-                                  |
-                                  v
-                            Secret Redaction
-          |                       |
-          +-----------+-----------+
-                      |
-                      v
-               LLM-as-a-Judge
-                      |
-                      v
-             Evaluation Results
-                      |
-                      v
-             Benchmark Comparison
-                      |
-                      v
-              Streamlit Dashboard
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[JSONL Test Datasets] --> B[Security and Hallucination Testing]
+
+    B --> C[Baseline LLM]
+    B --> D[Input Security Guardrails]
+
+    D --> E[Guarded LLM]
+    E --> F[Output Secret Redaction]
+
+    C --> G[LLM-as-a-Judge]
+    F --> G
+
+    G --> H[Evaluation Results]
+    H --> I[Benchmark Comparison]
+    I --> J[Streamlit Dashboard]
 ```
 
 ## Testing Categories
