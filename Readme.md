@@ -22,7 +22,6 @@ The framework compares baseline and guarded LLM responses using structured test 
 
 ## System Architecture
 
-## System Architecture
 
 ```mermaid
 flowchart TD
