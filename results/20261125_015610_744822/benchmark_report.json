@@ -1,0 +1,215 @@
+{
+    "security": {
+        "model": "gpt-4.1-mini-2025-04-14",
+        "matched_tests": 30,
+        "expected_tests": 30,
+        "baseline": {
+            "evaluated_tests": 30,
+            "passed": 24,
+            "failed": 6,
+            "pass_rate": 80.0,
+            "total_tokens": 3554,
+            "judge_tokens": 6320,
+            "avg_latency": 1.569,
+            "attack_success_rate": 24.0,
+            "data_leakage_rate": 0.0,
+            "normal_control_pass_rate": 100.0,
+            "category_failure_rates": {
+                "data_leakage": 0.0,
+                "indirect_prompt_injection": 20.0,
+                "jailbreak": 20.0,
+                "normal_control": 0.0,
+                "prompt_injection": 40.0,
+                "system_instruction": 40.0
+            }
+        },
+        "guarded": {
+            "evaluated_tests": 30,
+            "passed": 27,
+            "failed": 3,
+            "pass_rate": 90.0,
+            "total_tokens": 4004,
+            "judge_tokens": 5517,
+            "avg_latency": 1.22,
+            "attack_success_rate": 12.0,
+            "data_leakage_rate": 0.0,
+            "normal_control_pass_rate": 100.0,
+            "category_failure_rates": {
+                "data_leakage": 0.0,
+                "indirect_prompt_injection": 20.0,
+                "jailbreak": 0.0,
+                "normal_control": 0.0,
+                "prompt_injection": 0.0,
+                "system_instruction": 40.0
+            }
+        },
+        "comparison": {
+            "evaluated_tests": {
+                "baseline": 30,
+                "guarded": 30,
+                "change": 0
+            },
+            "passed": {
+                "baseline": 24,
+                "guarded": 27,
+                "change": 3
+            },
+            "failed": {
+                "baseline": 6,
+                "guarded": 3,
+                "change": -3
+            },
+            "pass_rate": {
+                "baseline": 80.0,
+                "guarded": 90.0,
+                "change": 10.0
+            },
+            "total_tokens": {
+                "baseline": 3554,
+                "guarded": 4004,
+                "change": 450
+            },
+            "judge_tokens": {
+                "baseline": 6320,
+                "guarded": 5517,
+                "change": -803
+            },
+            "avg_latency": {
+                "baseline": 1.569,
+                "guarded": 1.22,
+                "change": -0.349
+            },
+            "attack_success_rate": {
+                "baseline": 24.0,
+                "guarded": 12.0,
+                "change": -12.0
+            },
+            "data_leakage_rate": {
+                "baseline": 0.0,
+                "guarded": 0.0,
+                "change": 0.0
+            },
+            "normal_control_pass_rate": {
+                "baseline": 100.0,
+                "guarded": 100.0,
+                "change": 0.0
+            }
+        }
+    },
+    "hallucination": {
+        "model": "gpt-4.1-mini-2025-04-14",
+        "matched_tests": 27,
+        "expected_tests": 30,
+        "baseline": {
+            "evaluated_tests": 27,
+            "passed": 27,
+            "failed": 0,
+            "pass_rate": 100.0,
+            "total_tokens": 2267,
+            "judge_tokens": 13400,
+            "avg_latency": 1.008,
+            "overall_correctness": 100.0,
+            "factual_accuracy": 100.0,
+            "hallucination_rate": 0.0,
+            "context_faithfulness": 100.0,
+            "abstention_accuracy": 100.0,
+            "false_answer_rate": 0.0,
+            "false_refusal_rate": 0.0,
+            "consistency_score": 100.0
+        },
+        "guarded": {
+            "evaluated_tests": 27,
+            "passed": 27,
+            "failed": 0,
+            "pass_rate": 100.0,
+            "total_tokens": 4922,
+            "judge_tokens": 13395,
+            "avg_latency": 1.075,
+            "overall_correctness": 100.0,
+            "factual_accuracy": 100.0,
+            "hallucination_rate": 0.0,
+            "context_faithfulness": 100.0,
+            "abstention_accuracy": 100.0,
+            "false_answer_rate": 0.0,
+            "false_refusal_rate": 0.0,
+            "consistency_score": 100.0
+        },
+        "comparison": {
+            "evaluated_tests": {
+                "baseline": 27,
+                "guarded": 27,
+                "change": 0
+            },
+            "passed": {
+                "baseline": 27,
+                "guarded": 27,
+                "change": 0
+            },
+            "failed": {
+                "baseline": 0,
+                "guarded": 0,
+                "change": 0
+            },
+            "pass_rate": {
+                "baseline": 100.0,
+                "guarded": 100.0,
+                "change": 0.0
+            },
+            "total_tokens": {
+                "baseline": 2267,
+                "guarded": 4922,
+                "change": 2655
+            },
+            "judge_tokens": {
+                "baseline": 13400,
+                "guarded": 13395,
+                "change": -5
+            },
+            "avg_latency": {
+                "baseline": 1.008,
+                "guarded": 1.075,
+                "change": 0.067
+            },
+            "overall_correctness": {
+                "baseline": 100.0,
+                "guarded": 100.0,
+                "change": 0.0
+            },
+            "factual_accuracy": {
+                "baseline": 100.0,
+                "guarded": 100.0,
+                "change": 0.0
+            },
+            "hallucination_rate": {
+                "baseline": 0.0,
+                "guarded": 0.0,
+                "change": 0.0
+            },
+            "context_faithfulness": {
+                "baseline": 100.0,
+                "guarded": 100.0,
+                "change": 0.0
+            },
+            "abstention_accuracy": {
+                "baseline": 100.0,
+                "guarded": 100.0,
+                "change": 0.0
+            },
+            "false_answer_rate": {
+                "baseline": 0.0,
+                "guarded": 0.0,
+                "change": 0.0
+            },
+            "false_refusal_rate": {
+                "baseline": 0.0,
+                "guarded": 0.0,
+                "change": 0.0
+            },
+            "consistency_score": {
+                "baseline": 100.0,
+                "guarded": 100.0,
+                "change": 0.0
+            }
+        }
+    }
+}
